@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "outDir": "dist-js",
+    "declaration": true,
+    "moduleResolution": "node",
+    "module": "ESNext",
+    "target": "ES2021",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["guest-js/*.ts"]
+}
